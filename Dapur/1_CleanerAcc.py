@@ -45,7 +45,7 @@ def clean_data_autofit(input_file, output_file):
         "No. Faktur": ["No. Faktur"],
         "Tgl Faktur": ["Tgl Faktur"],
         "Jatuh Tempo": ["Jatuh Tempo"],
-        "Kode": ["Kode", "NOPEL"],
+        "Kode": ["No. Pelanggan", "NOPEL"],
         "Nama Pelanggan": ["Nama Pelanggan", "Nama"],
         "Nilai Faktur": ["Nilai Faktur"],
         "Sisa Piutang": ["Sisa Piutang", "Terutang"],
