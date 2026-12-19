@@ -4,14 +4,13 @@
   Smartfill.gs
 /Dapur
   0_DownloaderMasterData.py
-  1_x
+  1_x -> SBB: temp_df["No. Faktur"] = temp_df["No. Faktur"].astype(str).str.replace('INV/', '', regex=False)
   2_x
   3_MergedMaster2Main.py
   4_CleanZeroAR.py
   5_CompareGiro.py
   6_AdjDateFormat.py
   7_HelperSSData.py
-  8_x
-  9_HelperFraudData.py > df[kolom_target].astype(str).str.contains("CASE", case=False, na=False)
-  10_ARInjectionToSS.py
-  11_AutoOpenBrow.py
+  8_HelperFraudData.py > df[kolom_target].astype(str).str.contains("CASE", case=False, na=False)
+  9_ARInjectionToSS.py
+  10_AutoOpenBrow.py
