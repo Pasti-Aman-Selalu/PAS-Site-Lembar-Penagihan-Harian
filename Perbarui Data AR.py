@@ -29,9 +29,10 @@ def main():
         '5_CompareGiro.py',
         '6_AdjDateFormat.py',
         '7_HelperSSData.py',
-        '8_HelperFraudData.py',
-        '9_ARInjectionToSS.py',
-        '10_AutoOpenBrow.py',
+        '8_HelperSSDropLabel.py',
+        '9_HelperFraudData.py',
+        '10_ARInjectionToSS.py',
+        '11_AutoOpenBrow.py',
         'piutang.conf',
         'credentials.json',
     ]
