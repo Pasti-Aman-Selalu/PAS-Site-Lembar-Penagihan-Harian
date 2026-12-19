@@ -1,7 +1,7 @@
 /Addon
   Code.gs
-  Index.html > SBB
-  smartfill.gs
+  Index.html > PAS
+  Smartfill.gs
 /Dapur
   0_DownloaderMasterData.py
   1_x
@@ -11,6 +11,7 @@
   5_CompareGiro.py
   6_AdjDateFormat.py
   7_HelperSSData.py
-  8_HelperFraudData.py > df[kolom_target].astype(str).str.contains("CASE", case=False, na=False)
-  9_ARInjectionToSS.py
-  10_AutoOpenBrow.py
+  8_x
+  9_HelperFraudData.py > df[kolom_target].astype(str).str.contains("CASE", case=False, na=False)
+  10_ARInjectionToSS.py
+  11_AutoOpenBrow.py
